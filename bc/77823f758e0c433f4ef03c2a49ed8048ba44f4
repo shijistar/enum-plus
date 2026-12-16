@@ -1,0 +1,21 @@
+package.json
+  s_e48fea2f6e2b07::t_b6c905c3af2e4f 3
+CHANGELOG.md
+  s_e48fea2f6e2b07::t_2fd261803f0817 5-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc77823f758e0c433f4ef03c2a49ed8048ba44f4",
+  "prompts": {},
+  "sessions": {
+    "s_e48fea2f6e2b07": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d802a59ccffeTCOulaEEl1RbfE",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Sage Starr <shijistar@gmail.com>"
+    }
+  }
+}
