@@ -565,23 +565,29 @@ export interface ArrayBasedEnumInitOptions<
 > extends EnumInitOptions<T, K, V, LP> {
   /**
    * - **EN:** The name of the field in the enumeration item that stores the value, or the function to
-   *   get the key value, default is `value`. This option is only effective when initializing the
-   *   enum through an array.
-   * - **CN:** 枚举项的value字段名，或者获取key值的函数，默认为 `value`。此选项只有在通过数组初始化枚举时才有效。
+   *   get the key value. This option is only effective when initializing the enum through an
+   *   array.
+   * - **CN:** 枚举项的value字段名，或者获取key值的函数。此选项只有在通过数组初始化枚举时才有效。
+   *
+   * @default 'value'
    */
   getValue?: keyof T | ((item: T) => EnumValue);
   /**
    * - **EN:** The name of the field in the enumeration item that stores the label, or the function to
-   *   get the key value, default is `label`. This option is only effective when initializing the
-   *   enum through an array.
-   * - **CN:** 枚举项的label字段名，或者获取key值的函数，默认为 `label`。此选项只有在通过数组初始化枚举时才有效。
+   *   get the key value. This option is only effective when initializing the enum through an
+   *   array.
+   * - **CN:** 枚举项的label字段名，或者获取key值的函数。此选项只有在通过数组初始化枚举时才有效。
+   *
+   * @default 'value'
    */
   getLabel?: keyof T | ((item: T) => string);
   /**
    * - **EN:** The name of the field in the enumeration item that stores the key, or the function to
-   *   get the key value, default is `key`. This option is only effective when initializing the enum
-   *   through an array.
-   * - **CN:** 枚举项的key字段名，或者获取key值的函数，默认为 `key`。此选项只有在通过数组初始化枚举时才有效。
+   *   get the key value. This option is only effective when initializing the enum through an
+   *   array.
+   * - **CN:** 枚举项的key字段名，或者获取key值的函数。此选项只有在通过数组初始化枚举时才有效。
+   *
+   * @default 'key'
    */
   getKey?: keyof T | ((item: T) => string);
 }

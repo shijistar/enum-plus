@@ -823,15 +823,17 @@ export interface ToListConfig<
   OPTIONS extends EnumItemOptions<T, T[K], K, V, LP> = EnumItemOptions<T, T[K], K, V, LP>,
 > {
   /**
-   * - **EN:** The name of the value field in the output object, or a function to get the field name,
-   *   default is `value`
-   * - **CN:** 输出对象的value字段名，或者获取字段名的函数，默认为 `value`
+   * - **EN:** The name of the value field in the output object, or a function to get the field name.
+   * - **CN:** 输出对象的value字段名，或者获取字段名的函数。
+   *
+   * @default 'value'
    */
   valueField?: FOV;
   /**
-   * - **EN:** The name of the label field in the output object, or a function to get the field name,
-   *   default is `label`
-   * - **CN:** 输出对象的label字段名，或者获取字段名的函数，默认为 `label`
+   * - **EN:** The name of the label field in the output object, or a function to get the field name.
+   * - **CN:** 输出对象的label字段名，或者获取字段名的函数。
+   *
+   * @default 'label'
    */
   labelField?: FOL;
   /**
@@ -855,14 +857,18 @@ export interface ToMapConfig<
 > {
   /**
    * - **EN:** A field of `EnumItem` as the key of the output object, or a function to get the key of
-   *   items, default is `key`
-   * - **CN:** 作为输出对象key的`EnumItem`字段名，或者获取输出对象key的函数，默认为 `key`
+   *   items.
+   * - **CN:** 作为输出对象key的`EnumItem`字段名，或者获取输出对象key的函数。
+   *
+   * @default 'value'
    */
   keySelector?: KS;
   /**
    * - **EN:** A field of `EnumItem` as the value of the output object, or a function to get the value
-   *   of items, default is `value`
-   * - **CN:** 作为输出对象value的`EnumItem`字段名，或者获取输出对象value的函数，默认为 `value`
+   *   of items.
+   * - **CN:** 作为输出对象value的 `EnumItem` 字段名，或者获取输出对象value的函数。
+   *
+   * @default 'key'
    */
   valueSelector?: VS;
 }
