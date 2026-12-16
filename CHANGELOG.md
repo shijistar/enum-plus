@@ -2,6 +2,14 @@
 
 # enum-plus Changelog
 
+## 3.4.3
+
+2026-12-17
+
+### Bug Fixes
+
+- 🐞 Clarify default value descriptions in the JSDoc comments for `ToMapConfig`, `ToListConfig`, and array-based enum initialization options, and document them with `@default` tags.
+
 ## 3.4.2
 
 2026-11-23
