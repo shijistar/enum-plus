@@ -1,0 +1,21 @@
+src/enum.ts
+  s_e48fea2f6e2b07::t_b3da928970ad47 581
+src/enum-items.ts
+  s_e48fea2f6e2b07::t_b3ae57578e127e 871
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a643447ea6a2ee5ad4a557b4719c240adcb1cea0",
+  "prompts": {},
+  "sessions": {
+    "s_e48fea2f6e2b07": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d802a59ccffeTCOulaEEl1RbfE",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Sage Starr <shijistar@gmail.com>"
+    }
+  }
+}
