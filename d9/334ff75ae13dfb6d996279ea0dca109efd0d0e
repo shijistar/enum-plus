@@ -1,0 +1,20 @@
+src/enum-items.ts
+  h_a36dd9fce17841 826-829,833-836,860-863,868-871
+src/enum.ts
+  h_a36dd9fce17841 569,571-572,577-581,586-590
+  h_a36dd9fce17841 568,570
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d9334ff75ae13dfb6d996279ea0dca109efd0d0e",
+  "prompts": {},
+  "humans": {
+    "h_5af63d7c957505": {
+      "author": "Sage Starr (Leo) <shijistar@gmail.com>"
+    },
+    "h_a36dd9fce17841": {
+      "author": "Sage Starr <shijistar@gmail.com>"
+    }
+  }
+}
