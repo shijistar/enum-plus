@@ -868,7 +868,7 @@ export interface ToMapConfig<
    *   of items.
    * - **CN:** 作为输出对象value的 `EnumItem` 字段名，或者获取输出对象value的函数。
    *
-   * @default 'key'
+   * @default 'label'
    */
   valueSelector?: VS;
 }

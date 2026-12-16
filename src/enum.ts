@@ -578,7 +578,7 @@ export interface ArrayBasedEnumInitOptions<
    *   array.
    * - **CN:** 枚举项的label字段名，或者获取key值的函数。此选项只有在通过数组初始化枚举时才有效。
    *
-   * @default 'value'
+   * @default 'label'
    */
   getLabel?: keyof T | ((item: T) => string);
   /**
